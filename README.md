@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://iejournalclub.github.io/"><img src="https://raw.githubusercontent.com/IEJournalClub/iejournalclub.github.io/main/banner.png" width="100%" alt="IE Journal Club · Department of Industrial Engineering · Sharif University of Technology"></a>
+  <a href="https://iejournalclub.github.io/"><img src="https://raw.githubusercontent.com/IEJournalClub/iejournalclub.github.io/main/banner.png?v=8" width="100%" alt="IE Journal Club · Industrial Engineering Research"></a>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <h3 align="center">What would you test next?</h3>
 
-At **IE Journal Club**, students and researchers at **Sharif University of Technology** read industrial engineering papers together. We explore why a model works, where it breaks down and how to turn those limits into new research questions.
+At **IE Journal Club**, students and researchers read industrial engineering papers together. We explore why a model works, where it breaks down and how to turn those limits into new research questions.
 
 <table>
   <tr>
@@ -41,3 +41,4 @@ Our interests include **operations research**, **supply chain resilience**, **si
 Send us a link to a paper and one question you’d like to explore. We also welcome guest speakers and workshop leaders.
 
 **[iejournalclub.sut@gmail.com](mailto:iejournalclub.sut@gmail.com)** &nbsp; · &nbsp; [Session recordings](https://iejournalclub.github.io/#recordings) &nbsp; · &nbsp; [Website repository](https://github.com/IEJournalClub/iejournalclub.github.io)
+
