@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://iejournalclub.github.io/"><img src="https://raw.githubusercontent.com/IEJournalClub/iejournalclub.github.io/main/logo-avatar.png?v=9" width="150" height="150" alt="IE Journal Club wave logo"></a>
+</p>
+
+<p align="center">
   <a href="https://iejournalclub.github.io/"><img src="https://raw.githubusercontent.com/IEJournalClub/iejournalclub.github.io/main/banner.png?v=8" width="100%" alt="IE Journal Club · Industrial Engineering Research"></a>
 </p>
 
@@ -41,4 +45,5 @@ Our interests include **operations research**, **supply chain resilience**, **si
 Send us a link to a paper and one question you’d like to explore. We also welcome guest speakers and workshop leaders.
 
 **[iejournalclub.sut@gmail.com](mailto:iejournalclub.sut@gmail.com)** &nbsp; · &nbsp; [Session recordings](https://iejournalclub.github.io/#recordings) &nbsp; · &nbsp; [Website repository](https://github.com/IEJournalClub/iejournalclub.github.io)
+
 
